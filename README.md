@@ -35,7 +35,7 @@
 
 ## 鸣谢
 
-小果影视（红果链路形态参考）、openhongguo、hongguo-web（形态参考）。只学形态，代码自写。
+小果影视（红果链路形态参考）、openhongguo、hongguo-web（形态参考）。
 
 ## 许可
 
